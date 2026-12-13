@@ -34,3 +34,11 @@ Shorter option:
 > Built AI agents that turn requirements into test cases, run API and UI checks and draft bug reports (Claude Code, Node.js, Playwright).
 
 No numbers yet: add them only after Odai confirms they can be public.
+
+## 8. Resume and site updated 2026-12-13 (done)
+- Jira numbers refreshed: 430+ bugs reported, 700+ work items (counted 2026-12-13; were 390+ / 680+).
+- "2M+ students" platform scale added to the JO Academy entry (all five resume variants, LinkedIn text, this site). Sources: AWS blog "2 million students", press 2.1M+ across the region; the company's own page says 1.4M (older). It is the platform total, so keep the wording at "2M+".
+- "Top 7 of 125 interns" now sits under the Unihance role, worded as earned with the YOLOv11 project.
+- "Vector Databases" removed from the skills list (resume and site).
+- `assets/Odai_Ayyad_Resume.pdf` replaced by the new AI resume PDF.
+- Still to check: the "14,800+ images" fact on the YOLOv11 project card (local dataset counts differ from the README); refresh the Jira counts before the next reuse.
