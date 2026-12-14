@@ -46,6 +46,6 @@ It is an internal work tool with no public repo. Its entry is `qa-agents-platfor
 ## Resume
 
 - The published file is `assets/Odai_Ayyad_Resume.pdf`. It is the source of truth for content and section order.
-- Pending changes are listed in `RESUME_UPDATES.md`. Apply them, then delete the finished items from that file.
-- After a new PDF: replace the file under the same name, and make the site match it (headline, skills, experience bullets, numbers).
+- Resume sources and the pending-changes file (`RESUME_UPDATES.md`) live only in the private Resumes-Hub repo (`Documents/Odai Resume Project`, github.com/OdaiAyyad/Resumes-Hub). Apply the pending changes there, then delete the finished items from that file.
+- After a new AI resume PDF is exported in Resumes-Hub: copy it here, replace the file under the same name, and make the site match it (headline, skills, experience bullets, numbers).
 - Keep editable resume sources and instruction files out of this repo if they contain private details.
