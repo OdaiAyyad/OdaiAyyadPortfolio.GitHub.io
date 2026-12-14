@@ -33,7 +33,7 @@
             ]
         },
         {
-            role: 'Fab Lab Intern', place: 'The Makerspace, Crown Prince Foundation · Jordan', dates: 'Mar 2025 - Nov 2025', mark: 'printing3d',
+            role: 'Digital Fabrication Intern', place: 'The Makerspace, Crown Prince Foundation · Jordan', dates: 'Mar 2025 - Nov 2025', mark: 'printing3d',
             stats: [['20+', '2D and 3D designs']],
             points: ['Designed and modeled 20+ complex 2D and 3D projects using Fusion 360.', 'Operated laser cutters, vinyl cutters, CNC machines and 3D printers.', 'Applied digital fabrication techniques for rapid prototyping and manufacturing.'],
             skills: [
